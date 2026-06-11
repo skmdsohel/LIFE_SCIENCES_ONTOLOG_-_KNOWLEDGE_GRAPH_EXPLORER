@@ -1,0 +1,82 @@
+{
+  "diseases": [
+    {"id": "DIS001", "name": "Non-Small Cell Lung Cancer", "category": "Oncology", "icd10": "C34.9"},
+    {"id": "DIS002", "name": "Breast Cancer", "category": "Oncology", "icd10": "C50.9"},
+    {"id": "DIS003", "name": "Alzheimer's Disease", "category": "Neurology", "icd10": "G30.9"},
+    {"id": "DIS004", "name": "Parkinson's Disease", "category": "Neurology", "icd10": "G20"},
+    {"id": "DIS005", "name": "Type 2 Diabetes", "category": "Endocrinology", "icd10": "E11.9"},
+    {"id": "DIS006", "name": "Rheumatoid Arthritis", "category": "Immunology", "icd10": "M06.9"},
+    {"id": "DIS007", "name": "Chronic Hepatitis B", "category": "Infectious Disease", "icd10": "B18.1"},
+    {"id": "DIS008", "name": "Cystic Fibrosis", "category": "Genetic", "icd10": "E84.9"},
+    {"id": "DIS009", "name": "Melanoma", "category": "Oncology", "icd10": "C43.9"},
+    {"id": "DIS010", "name": "Crohn's Disease", "category": "Gastroenterology", "icd10": "K50.9"}
+  ],
+  "genes": [
+    {"id": "GEN001", "symbol": "EGFR", "chromosome": "7p11.2", "function": "Receptor tyrosine kinase"},
+    {"id": "GEN002", "symbol": "BRCA1", "chromosome": "17q21.31", "function": "DNA damage repair"},
+    {"id": "GEN003", "symbol": "APP", "chromosome": "21q21.3", "function": "Amyloid precursor"},
+    {"id": "GEN004", "symbol": "SNCA", "chromosome": "4q22.1", "function": "Alpha-synuclein encoding"},
+    {"id": "GEN005", "symbol": "INSR", "chromosome": "19p13.2", "function": "Insulin receptor"},
+    {"id": "GEN006", "symbol": "TNF", "chromosome": "6p21.33", "function": "Pro-inflammatory cytokine"},
+    {"id": "GEN007", "symbol": "CFTR", "chromosome": "7q31.2", "function": "Chloride channel"},
+    {"id": "GEN008", "symbol": "BRAF", "chromosome": "7q34", "function": "Serine/threonine kinase"}
+  ],
+  "proteins": [
+    {"id": "PRO001", "name": "Epidermal Growth Factor Receptor", "uniprot_id": "P00533", "family": "Receptor Tyrosine Kinase"},
+    {"id": "PRO002", "name": "BRCA1 Protein", "uniprot_id": "P38398", "family": "Tumor Suppressor"},
+    {"id": "PRO003", "name": "Amyloid Beta Precursor", "uniprot_id": "P05067", "family": "Membrane Protein"},
+    {"id": "PRO004", "name": "Alpha-Synuclein", "uniprot_id": "P37840", "family": "Synuclein"},
+    {"id": "PRO005", "name": "Insulin Receptor", "uniprot_id": "P06213", "family": "Receptor Tyrosine Kinase"},
+    {"id": "PRO006", "name": "Tumor Necrosis Factor", "uniprot_id": "P01375", "family": "Cytokine"},
+    {"id": "PRO007", "name": "CFTR", "uniprot_id": "P13569", "family": "ABC Transporter"},
+    {"id": "PRO008", "name": "B-Raf Kinase", "uniprot_id": "P15056", "family": "Serine/Threonine Kinase"},
+    {"id": "PRO009", "name": "PD-L1", "uniprot_id": "Q9NZQ7", "family": "Immune Checkpoint"},
+    {"id": "PRO010", "name": "HER2", "uniprot_id": "P04626", "family": "Receptor Tyrosine Kinase"}
+  ],
+  "compounds": [
+    {"id": "CMP001", "name": "Gefitinib", "molecular_formula": "C22H24ClFN4O3", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP002", "name": "Olaparib", "molecular_formula": "C24H23FN4O3", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP003", "name": "Aducanumab", "molecular_formula": "C6472H10028N1740O2014S46", "phase": "Approved", "modality": "Monoclonal Antibody"},
+    {"id": "CMP004", "name": "Levodopa", "molecular_formula": "C9H11NO4", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP005", "name": "Metformin", "molecular_formula": "C4H11N5", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP006", "name": "Adalimumab", "molecular_formula": "C6428H9912N1694O1987S46", "phase": "Approved", "modality": "Monoclonal Antibody"},
+    {"id": "CMP007", "name": "Ivacaftor", "molecular_formula": "C24H28N2O3", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP008", "name": "Vemurafenib", "molecular_formula": "C23H18ClF2N3O3S", "phase": "Approved", "modality": "Small Molecule"},
+    {"id": "CMP009", "name": "Pembrolizumab", "molecular_formula": "C6504H10004N1716O2036S46", "phase": "Approved", "modality": "Monoclonal Antibody"},
+    {"id": "CMP010", "name": "Trastuzumab", "molecular_formula": "C6470H10012N1726O2013S42", "phase": "Approved", "modality": "Monoclonal Antibody"},
+    {"id": "CMP011", "name": "LSX-2199", "molecular_formula": "C21H22N4O2", "phase": "Phase II", "modality": "Small Molecule"},
+    {"id": "CMP012", "name": "NX-4471", "molecular_formula": "C18H19N5O3", "phase": "Phase I", "modality": "Small Molecule"}
+  ],
+  "researchers": [
+    {"id": "RES001", "name": "Dr. Aditi Sharma", "affiliation": "AIIMS Delhi", "specialty": "Oncology", "country": "India"},
+    {"id": "RES002", "name": "Dr. Marcus Chen", "affiliation": "Stanford University", "specialty": "Neurology", "country": "USA"},
+    {"id": "RES003", "name": "Dr. Elena Rossi", "affiliation": "University of Milan", "specialty": "Immunology", "country": "Italy"},
+    {"id": "RES004", "name": "Dr. Hiroshi Tanaka", "affiliation": "RIKEN", "specialty": "Structural Biology", "country": "Japan"},
+    {"id": "RES005", "name": "Dr. Priya Iyer", "affiliation": "Tata Memorial Centre", "specialty": "Oncology", "country": "India"},
+    {"id": "RES006", "name": "Dr. James O'Connor", "affiliation": "Trinity College Dublin", "specialty": "Endocrinology", "country": "Ireland"},
+    {"id": "RES007", "name": "Dr. Sophie Laurent", "affiliation": "Institut Pasteur", "specialty": "Infectious Disease", "country": "France"},
+    {"id": "RES008", "name": "Dr. Rajesh Verma", "affiliation": "IISc Bangalore", "specialty": "Computational Biology", "country": "India"},
+    {"id": "RES009", "name": "Dr. Anna Kowalski", "affiliation": "Max Planck Institute", "specialty": "Genetics", "country": "Germany"},
+    {"id": "RES010", "name": "Dr. David Park", "affiliation": "Seoul National University", "specialty": "Pharmacology", "country": "South Korea"}
+  ],
+  "experiments": [
+    {"id": "EXP001", "title": "EGFR Inhibition Dose-Response in NSCLC Cell Lines", "assay_type": "In Vitro Cytotoxicity", "year": 2023, "location": "AIIMS Delhi"},
+    {"id": "EXP002", "title": "PARP Inhibitor Screen in BRCA1-mutant Tumors", "assay_type": "High-Throughput Screening", "year": 2024, "location": "Tata Memorial Centre"},
+    {"id": "EXP003", "title": "Amyloid Plaque Reduction in Murine Model", "assay_type": "In Vivo", "year": 2023, "location": "Stanford University"},
+    {"id": "EXP004", "title": "Alpha-Synuclein Aggregation Assay", "assay_type": "Biochemical", "year": 2024, "location": "RIKEN"},
+    {"id": "EXP005", "title": "Insulin Sensitization Profiling", "assay_type": "Cellular Metabolism", "year": 2022, "location": "Trinity College Dublin"},
+    {"id": "EXP006", "title": "TNF-alpha Neutralization Assay", "assay_type": "ELISA", "year": 2023, "location": "University of Milan"},
+    {"id": "EXP007", "title": "CFTR Channel Activity Restoration", "assay_type": "Patch Clamp", "year": 2024, "location": "Institut Pasteur"},
+    {"id": "EXP008", "title": "BRAF V600E Inhibitor SAR Study", "assay_type": "Structure-Activity Relationship", "year": 2023, "location": "Seoul National University"},
+    {"id": "EXP009", "title": "PD-L1 Expression Profiling Across Tumor Types", "assay_type": "IHC", "year": 2024, "location": "Tata Memorial Centre"},
+    {"id": "EXP010", "title": "In Silico HER2 Binding Affinity Prediction", "assay_type": "Molecular Docking", "year": 2024, "location": "IISc Bangalore"}
+  ],
+  "clinical_trials": [
+    {"id": "CT001", "nct_id": "NCT04567890", "phase": "Phase III", "status": "Recruiting", "country": "India"},
+    {"id": "CT002", "nct_id": "NCT04123456", "phase": "Phase II", "status": "Active", "country": "USA"},
+    {"id": "CT003", "nct_id": "NCT05012345", "phase": "Phase III", "status": "Completed", "country": "Germany"},
+    {"id": "CT004", "nct_id": "NCT04778899", "phase": "Phase II", "status": "Recruiting", "country": "Japan"},
+    {"id": "CT005", "nct_id": "NCT05334455", "phase": "Phase I", "status": "Active", "country": "India"},
+    {"id": "CT006", "nct_id": "NCT04998877", "phase": "Phase III", "status": "Completed", "country": "France"}
+  ]
+}
